@@ -1,4 +1,3 @@
-# Ignore MySQL data
 mysql-data/
 *.pyc
 __pycache__/
